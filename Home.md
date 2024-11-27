@@ -2,3 +2,5 @@ Important links:
 
 PLOS Search Source: https://github.com/CoLRev-Environment/colrev/issues/359
 
+colrev.loader.bib.BIBLoader: https://colrev-environment.github.io/colrev/dev_docs/_autosummary/colrev.loader.bib.BIBLoader.html#colrev-loader-bib-bibloader
+
