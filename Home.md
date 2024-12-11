@@ -7,3 +7,5 @@ colrev.loader.bib.BIBLoader: https://colrev-environment.github.io/colrev/dev_doc
 CEP003 - SearchSources: https://colrev-environment.github.io/colrev/foundations/cep/cep003_search_sources.html
 
 methods and classes for colrev: https://colrev-environment.github.io/colrev/dev_docs/_autosummary/colrev.html#module-colrev
+
+crossref metadates: https://www.crossref.org/documentation/schema-library/required-recommended-elements/
