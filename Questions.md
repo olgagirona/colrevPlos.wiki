@@ -3,3 +3,5 @@
 2. Are the flag_retacts needed for PLOS? Because the type retraction does not exist for PLOS.
 Actually they exist. On the api.org the article types are [this ones](https://api.plos.org/solr/search-fields/)
 But if you enter this [query](https://api.plos.org/search?q=article_type:retraction), it does return results.
+
+3. In PLOS there no field "YEAR", so the method _set_forthcoming makes sense on PLOS?
