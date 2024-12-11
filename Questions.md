@@ -4,4 +4,6 @@
 Actually they exist. On the api.org the article types are [this ones](https://api.plos.org/solr/search-fields/)
 But if you enter this [query](https://api.plos.org/search?q=article_type:retraction), it does return results.
 
-3. In PLOS there no field "YEAR", so the method _set_forthcoming makes sense on PLOS?
+3. As in PLOS we are only taking the article, the method _set_forthcoming makes sense on PLOS?
+
+
