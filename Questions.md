@@ -7,3 +7,5 @@ But if you enter this [query](https://api.plos.org/search?q=article_type:retract
 3. As in PLOS we are only taking the article, the method _set_forthcoming makes sense on PLOS?
 
 
+4. What is the field retracted? (ask related to the method plos_prep_record)
+
