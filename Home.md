@@ -9,3 +9,5 @@ CEP003 - SearchSources: https://colrev-environment.github.io/colrev/foundations/
 methods and classes for colrev: https://colrev-environment.github.io/colrev/dev_docs/_autosummary/colrev.html#module-colrev
 
 crossref metadates: https://www.crossref.org/documentation/schema-library/required-recommended-elements/
+
+PLOS Fields format: https://colrev-environment.github.io/colrev/foundations/cep/cep002_data_schema.html
