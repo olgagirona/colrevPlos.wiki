@@ -9,3 +9,8 @@ But if you enter this [query](https://api.plos.org/search?q=article_type:retract
 
 4. What is the field retracted? (ask related to the method plos_prep_record)
 
+##Meeting 19/12/20024
+1. Resct to the author, how do i detect institutional authors?  
+    - particles = {"de", "del", "la", "van", "von", "der", "di", "da", "le"}
+
+
