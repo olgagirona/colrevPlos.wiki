@@ -11,3 +11,10 @@ methods and classes for colrev: https://colrev-environment.github.io/colrev/dev_
 crossref metadates: https://www.crossref.org/documentation/schema-library/required-recommended-elements/
 
 PLOS Fields format: https://colrev-environment.github.io/colrev/foundations/cep/cep002_data_schema.html
+
+## Query
+### PLOS:
+http://api.plos.org/search?q=literature
+
+### Crossref:
+https://api.crossref.org/works?query.bibliographic=literature
