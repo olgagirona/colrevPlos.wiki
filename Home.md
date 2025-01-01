@@ -12,6 +12,9 @@ crossref metadates: https://www.crossref.org/documentation/schema-library/requir
 
 PLOS Fields format: https://colrev-environment.github.io/colrev/foundations/cep/cep002_data_schema.html
 
+format colrev: 
+https://colrev-environment.github.io/colrev/manual/appendix/quality_model.html
+
 ## Query
 ### PLOS:
 http://api.plos.org/search?q=literature
